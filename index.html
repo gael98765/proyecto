@@ -1,71 +1,88 @@
 <!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Frutas y Verduras de Villa de Allende — Conservación & Venta</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+body{
+margin:0;
+font-family:Poppins, sans-serif;
+background:linear-gradient(135deg,#fdfcfb,#e2d1c3);
+color:#333;
+}
+header{
+background:linear-gradient(90deg,#ff7e5f,#feb47b);
+padding:20px;
+text-align:center;
+color:white;
+}
+header h1{margin:0;font-size:2em}
+header p{margin:5px 0 0}
+
+
+nav{
+background:#fff;
+padding:10px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+nav ul{list-style:none;margin:0;padding:0;display:flex;justify-content:center;gap:20px}
+nav a{text-decoration:none;color:#ff7e5f;font-weight:600}
+
+
+section{max-width:1100px;margin:30px auto;padding:20px;background:white;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,0.1)}
+section h2{text-align:center;color:#ff7e5f;margin-top:0}
+
+
+.tabla-frutas{width:100%;border-collapse:collapse;margin-top:20px}
+.tabla-frutas th,.tabla-frutas td{padding:12px;text-align:center;color:white;font-weight:600}
+.tabla-frutas th{background:#333}
+
+
+.manzana{background:#ff4d4d}
+.guayaba{background:#ff9966}
+.platano{background:#ffcc00;color:#333}
+.higo{background:#993399}
+.mango{background:#ff9900}
+.citricos{background:#ffcc66;color:#333}
+.fresa{background:#e60073}
+
+
+footer{
+text-align:center;
+padding:15px;
+margin-top:30px;
+background:linear-gradient(90deg,#ff7e5f,#feb47b);
+color:white;
+border-top-left-radius:12px;
+border-top-right-radius:12px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Frutas y Verduras de Villa de Allende</h1>
+<p>Conservación · Venta · Comunidad</p>
+</header>
+
+
+<nav>
+<ul>
+<li><a href="#sobre">Sobre</a></li>
+<li><a href="#temporada">Temporada</a></li>
+<li><a href="#contacto">Contacto</a></li>
 </ul>
-<p class="muted">Si necesitas recetas detalladas o fichas técnicas para producir a nivel pequeño negocio, solicita la guía completa en el formulario de contacto.</p>
+</nav>
+
+
+<section id="sobre">
+<h2>Sobre el proyecto</h2>
+<p>Este portal difunde la conservación y venta de frutas y verduras de temporada en Villa de Allende. Promovemos prácticas sostenibles y apoyamos a productores locales con un espacio de difusión digital.</p>
 </section>
 
 
-<!-- Contacto y mapa -->
-<section style="margin-top:20px" class="card" id="contacto">
-<h3>Contacto / Pedidos</h3>
-<div class="contact-grid">
-<div>
-<p class="muted">Déjanos tus datos y el pedido. También puedes solicitar visitas a huertos y cursos de conservación.</p>
-<form action="#" method="post">
-<input type="text" name="nombre" placeholder="Nombre completo" required />
-<input type="email" name="email" placeholder="Correo electrónico" required />
-<select name="tipo">
-<option value="consulta">Consulta</option>
-<option value="pedido">Pedido</option>
-<option value="donacion">Donación</option>
-</select>
-<textarea name="mensaje" rows="4" placeholder="Tu mensaje o pedido"></textarea>
-<button type="submit">Enviar</button>
-</form>
-</div>
-
-
-<div>
-<h4>Información</h4>
-<p class="muted">Dirección: Plaza Principal, Villa de Allende, Estado. (Usar dirección real al publicar)</p>
-<p class="muted">Tel / WhatsApp: +52 1 (722) XXX XXXX</p>
-<p class="muted">Horario: Lun - Dom: 8:00 - 17:00</p>
-
-
-<!-- Mapa embebido: reemplaza el src por tu mapa real de Google Maps si deseas -->
-<div style="margin-top:8px;border-radius:10px;overflow:hidden;box-shadow:0 8px 20px rgba(2,6,23,0.06)">
-<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d..." width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
-</div>
-</div>
-</div>
-</section>
-
-
-<!-- Galería -->
-<section class="card" style="margin-top:20px">
-<h3>Galería local</h3>
-<div class="gallery" style="margin-top:12px">
-<img src="https://images.unsplash.com/photo-1506806732259-39c2d0268443?auto=format&fit=crop&w=800&q=60" alt="Huerto"/>
-<img src="https://images.unsplash.com/photo-1472750013953-6f6ff33b5a2d?auto=format&fit=crop&w=800&q=60" alt="Cosecha"/>
-<img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=60" alt="Mercado local"/>
-<img src="https://images.unsplash.com/photo-1502880195258-9a6a476acb12?auto=format&fit=crop&w=800&q=60" alt="Empaque"/>
-<img src="https://images.unsplash.com/photo-1484981184820-2e84ea0e4b04?auto=format&fit=crop&w=800&q=60" alt="Mermelada casera"/>
-<img src="https://images.unsplash.com/photo-1496346651079-6ca5cb67f42f?auto=format&fit=crop&w=800&q=60" alt="Venta en tianguis"/>
-</div>
-</section>
-
-
-</main>
-
-
-<footer>
-<div class="container">
-<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
-<div class="meta">© 2025 Frutas Villa de Allende — Proyecto Comunitario</div>
-<div class="meta">Hecho con ❤️ para apoyar la producción local</div>
-</div>
-</div>
-</footer>
-
-
-</body>
+<section id="temporada">
+<h2>Calendario de Temporada</h2>
 </html>
+
